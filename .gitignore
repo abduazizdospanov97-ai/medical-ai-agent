@@ -1,0 +1,46 @@
+# Environment
+.env
+*.env
+
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+env/
+
+# Build artifacts
+dist/
+build/
+frontend/dist/
+
+# Logs
+logs/*.log
+
+# ML models (katta fayllar — alohida yuklab olinadi)
+models/*.pkl
+models/_ckpt_*.pkl
+!models/.gitkeep
+
+# Dataset
+!data/.gitkeep
+
+# Database fayllar
+*.db
+*.db-shm
+*.db-wal
+
+# Dataset (44MB)
+data/Diseases_and_Symptoms_dataset.csv
+
+# OS
+.DS_Store
+Thumbs.db
+*.zip
+
+# Claude
+.claude/
